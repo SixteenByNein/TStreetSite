@@ -1,0 +1,10 @@
+@font-face {
+    font-family: "Highway";
+    src: url("/resources/HWYGWDE.TTF");
+}
+
+html{
+
+    font-family: "Highway";
+
+}
